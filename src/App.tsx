@@ -246,7 +246,7 @@ export default function App() {
       if (document.visibilityState !== 'visible') return;
       fetchList(false);
       if (selectedId) fetchDetail(selectedId, false);
-    }, 4000);
+    }, 30000);
 
     const handleVisibility = () => {
       if (document.visibilityState === 'visible') {
